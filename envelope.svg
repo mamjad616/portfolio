@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420">
-<defs><pattern id="lining" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#dce5f8"/><path d="M0 11L11 0L22 11L11 22Z" fill="none" stroke="#3c5fc0" stroke-width="2"/><path d="M5 11L11 5L17 11L11 17Z" fill="#3c5fc0"/></pattern></defs>
-<path d="M30 180L260 20L490 180Z" fill="url(#lining)" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
-<rect x="30" y="180" width="460" height="220" fill="url(#lining)"/>
-<g transform="rotate(-2 260 200)"><rect x="80" y="90" width="360" height="250" fill="#fff"/><g fill="#14213d"><rect x="112" y="122" width="150" height="12"/></g><g fill="#a9b8dc"><rect x="112" y="150" width="290" height="7"/><rect x="112" y="168" width="262" height="7"/><rect x="112" y="186" width="280" height="7"/></g></g>
-<path d="M30 180L215 300L30 400Z" fill="#f3f6fd"/><path d="M490 180L305 300L490 400Z" fill="#f3f6fd"/>
-<path d="M30 400L240 275Q260 263 280 275L490 400Z" fill="#fff" stroke="#b9c7ea" stroke-width="2"/>
-<g transform="translate(260 300) scale(1.05)"><circle r="50" fill="#c0262d"/><circle r="42" fill="none" stroke="#fff" stroke-width="2"/><path d="M-29 18V-18L-16 4L-3 -18V18M3 18L16 -18L29 18M8 6H24" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/></g>
-</svg>
