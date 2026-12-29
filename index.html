@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maryam Amjad | Aspiring Cybersecurity Engineer</title>
+  <meta name="description" content="Portfolio of Maryam Amjad, a BS Computer Science student at UMT Lahore preparing for a career in cybersecurity.">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Runs before the page is drawn, so the mobile menu does not flash open -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <div class="wrap header-row">
+      <a class="brand" href="#home">Maryam Amjad</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#pathway">Pathway</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#case-studies">Case studies</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- Module 1: Home and professional identity -->
+    <section id="home" class="hero" data-section>
+      <div class="hero-pattern" id="hero-pattern" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Maryam Amjad</h1>
+          <p class="headline">Aspiring Cybersecurity Engineer</p>
+          <p>I am a 7th-semester computer science student at UMT, Lahore, focusing on cybersecurity. I lead a four-person Final Year Project on protecting AI agents from prompt injection. I want to help teams find weak points early and explain clearly how to fix them.</p>
+          <p class="actions">
+            <a class="button" href="#projects">View My Projects</a>
+            <a class="button button-outline" href="#contact">Contact Me</a>
+            <a class="resume-link" href="assets/resume.pdf">Resume (PDF)</a>
+          </p>
+        </div>
+        <img class="hero-art" src="assets/envelope.svg" width="520" height="420" alt="Drawing of an open envelope with a patterned security lining and a seal carrying the initials M A.">
+      </div>
+      <div class="wrap preview">
+        <div>
+          <h2>What I work with</h2>
+          <p>Web application testing, AI agent security, C++, Python and machine learning basics. <a href="#skills">See skills and levels</a></p>
+        </div>
+        <div>
+          <h2>What I am building now</h2>
+          <p>PORTCULLIS, a gateway that checks what goes in and out of an AI agent. <a href="#portcullis">Read the case study</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 2: About me -->
+    <section id="about" class="band" data-section aria-labelledby="about-title">
+      <div class="wrap split">
+        <h2 id="about-title">About me</h2>
+        <div class="content">
+          <p class="lead">I am a 7th-semester BS Computer Science student at the University of Management and Technology, Lahore. My focus is cybersecurity and my elective is Data Mining.</p>
+          <p>Those two subjects meet in most of what I have done. I did a data engineering internship at Alpha Bridge in summer 2025 and a research project on detecting network intrusions with machine learning. Now I lead my Final Year Project, a security gateway for AI agents.</p>
+
+          <h3>What I am curious about</h3>
+          <p>How AI agents can be tricked by the text they read, how scam messages persuade people, and how much trouble could be avoided if someone asked security questions at the design stage.</p>
+
+          <h3>Strengths, with examples</h3>
+          <ul>
+            <li><strong>Leading a team.</strong> I lead a team of four on PORTCULLIS, with a 65-page technical design written so far.</li>
+            <li><strong>Building things from the parts up.</strong> My Hotel Management System uses a linked list, stack and priority queue written from scratch.</li>
+            <li><strong>Writing things down properly.</strong> My intrusion detection project ended in a report of about 30 pages, including the mathematics.</li>
+          </ul>
+
+          <h3>What I value</h3>
+          <ul>
+            <li><strong>Permission first.</strong> I only test systems I am allowed to test.</li>
+            <li><strong>Honest reporting.</strong> If something is unfinished, I say so. The status labels on this site follow that rule.</li>
+            <li><strong>Learning by doing.</strong> Each stage of my roadmap has to end in something another person can check.</li>
+          </ul>
+
+          <h3>Why this field</h3>
+          <p>In data work, the question was whether the data was right. In security, the question becomes who else can reach it and what they could do with it. I find that second question harder to put down.</p>
+
+          <h3 id="experience">Experience so far</h3>
+          <dl class="timeline">
+            <dt>Data Engineering Intern</dt>
+            <dd>Alpha Bridge, Lahore<br>1 June to 27 July 2025<br>Kept the team's documentation and data records in order, helped with daily data handling, and applied data preprocessing and feature engineering in machine learning work.</dd>
+            <dt>Volunteer</dt>
+            <dd>Allah Wala Trust, Lahore<br>Helped with food distribution drives.</dd>
+          </dl>
+          <p><strong>My level, plainly:</strong> I am a student with one internship, and it was in data, not security. My security experience comes from labs, coursework and projects. PORTCULLIS and CyberSafe Women Pakistan are both unfinished.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 3: Career pathway -->
+    <section id="pathway" class="band tint" data-section aria-labelledby="pathway-title">
+      <div class="wrap split">
+        <h2 id="pathway-title">Career pathway: Cybersecurity Engineer</h2>
+        <div class="content">
+          <p class="lead">A cybersecurity engineer builds and checks the protections around a system, so that a mistake or an attack does less damage.</p>
+          <p>Part of the job is technical: testing, watching, fixing. The other part is explaining risk to people who have to decide what gets fixed first.</p>
+
+          <h3>Typical responsibilities</h3>
+          <ul>
+            <li>Test systems for weaknesses, with permission, and check that fixes worked.</li>
+            <li>Watch networks and logs for signs of a break-in.</li>
+            <li>Set up protections such as firewalls, encryption and access rules.</li>
+            <li>Write small tools that make checking faster.</li>
+            <li>Investigate incidents and write up what happened.</li>
+          </ul>
+
+          <h3>Why I chose it</h3>
+          <p>It uses the parts of computer science I want to keep doing: programming, working with data, and figuring out how something behaves when it is used in a way nobody planned. My focus area and Data Mining elective also overlap here, because a lot of security work means finding the odd pattern in a pile of records.</p>
+
+          <h3>Tools and foundations it needs</h3>
+          <p>Networking, operating systems and databases come first. After those: Linux, Python, Nmap, Wireshark, Burp Suite, and the OWASP Top 10. This is a list for the role, not a claim that I know them all.</p>
+
+          <h3>What I am aiming for</h3>
+          <p><strong>First role:</strong> junior penetration tester or junior security engineer, starting after I graduate in 2027. <strong>Where:</strong> public digital services, banking or education, because all three hold personal records that people cannot simply replace. <strong>Problems:</strong> login security and access control in web applications.</p>
+
+          <h3>Where I am and what is required</h3>
+          <table>
+          <caption class="visually-hidden">Comparison of role requirements, my current level and my next step</caption>
+          <thead>
+            <tr><th scope="col">What the role needs</th><th scope="col">Where I am now</th><th scope="col">What I will do about it</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Testing web applications</th>
+              <td data-label="Where I am now">Labs in DVWA and PortSwigger, including SQL injection</td>
+              <td data-label="What I will do about it">Finish 30 more labs and test my own CyberSafe site</td>
+            </tr>
+            <tr>
+              <th scope="row">Designing protections</th>
+              <td data-label="Where I am now">Leading the design of PORTCULLIS, not built yet</td>
+              <td data-label="What I will do about it">Build it with my team and measure it on benchmarks</td>
+            </tr>
+            <tr>
+              <th scope="row">Writing secure software</th>
+              <td data-label="Where I am now">My C++ project still has a password in the source</td>
+              <td data-label="What I will do about it">Fix the known problems and test each fix</td>
+            </tr>
+            <tr>
+              <th scope="row">Detecting attacks</th>
+              <td data-label="Where I am now">A research project on intrusion detection, using an older dataset</td>
+              <td data-label="What I will do about it">Practice with newer data</td>
+            </tr>
+            <tr>
+              <th scope="row">Clear security reports</th>
+              <td data-label="Where I am now">A research report and a design document, no public security report</td>
+              <td data-label="What I will do about it">Publish the CyberSafe security report</td>
+            </tr>
+            <tr>
+              <th scope="row">Work experience in security</th>
+              <td data-label="Where I am now">A data engineering internship, no security job yet</td>
+              <td data-label="What I will do about it">Apply for junior roles and internships in 2027</td>
+            </tr>
+          </tbody>
+          </table>
+
+          <h3>References</h3>
+          <ul>
+            <li><a href="https://www.onetonline.org/link/summary/15-1299.05" target="_blank" rel="noopener noreferrer">O*NET OnLine: Information Security Engineers<span class="visually-hidden"> (opens in a new tab)</span></a>, for typical tasks.</li>
+            <li><a href="https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/current-version" target="_blank" rel="noopener noreferrer">NIST NICE Framework<span class="visually-hidden"> (opens in a new tab)</span></a>, for how security work is divided into roles.</li>
+            <li><a href="https://owasp.org/Top10/2025/" target="_blank" rel="noopener noreferrer">OWASP Top 10:2025<span class="visually-hidden"> (opens in a new tab)</span></a>, for common web application risks.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 4: Skills and competencies -->
+    <section id="skills" class="band dark" data-section aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Skills and competencies</h2>
+        <p class="lead">I use three levels: <strong>Foundational understanding</strong>, <strong>Practiced in coursework</strong>, and <strong>Applied independently in a project</strong>. The third level is only for skills used in a finished project.</p>
+        <div class="skill-grid">
+          <section class="skill-group">
+            <h3>Security</h3>
+            <ul>
+              <li>
+                <strong>Web application testing</strong>
+                <span class="level">Practiced in coursework</span>
+                <p>I have done hands-on labs in DVWA and the PortSwigger Web Security Academy, including SQL injection, in a controlled setup. <a href="#training">See my lab practice</a></p>
+              </li>
+              <li>
+                <strong>AI agent security</strong>
+                <span class="level">Foundational understanding</span>
+                <p>I am learning prompt injection and tool-call rules by leading the design of PORTCULLIS. <a href="#portcullis">See PORTCULLIS</a></p>
+              </li>
+              <li>
+                <strong>Networking</strong>
+                <span class="level">Practiced in coursework</span>
+                <p>IP addressing, VLANs and practice networks in Packet Tracer. <a href="#education">See my education</a></p>
+              </li>
+            </ul>
+          </section>
+          <section class="skill-group">
+            <h3>Programming</h3>
+            <ul>
+              <li>
+                <strong>C++ and data structures</strong>
+                <span class="level">Applied independently in a project</span>
+                <p>I wrote a linked list, stack and heap-based priority queue inside one console program. <a href="#hotel-system">See the Hotel Management System</a></p>
+              </li>
+              <li>
+                <strong>HTML, CSS and JavaScript</strong>
+                <span class="level">Foundational understanding</span>
+                <p>I am using them to build the CyberSafe Women Pakistan site. <a href="#cybersafe">See the project</a></p>
+              </li>
+              <li>
+                <strong>C and OpenMP</strong>
+                <span class="level">Practiced in coursework</span>
+                <p>I benchmarked parallel code and checked which loops can safely run in parallel. <a href="#other-work">See the benchmarks</a></p>
+              </li>
+              <li>
+                <strong>Python</strong>
+                <span class="level">Practiced in coursework</span>
+                <p>Used at university, and I completed an online introduction course. <a href="#training">See my training</a></p>
+              </li>
+            </ul>
+          </section>
+          <section class="skill-group">
+            <h3>Data</h3>
+            <ul>
+              <li>
+                <strong>Machine learning basics</strong>
+                <span class="level">Applied independently in a project</span>
+                <p>I compared Naive Bayes and Logistic Regression for intrusion detection. <a href="#intrusion-detection">See the research project</a></p>
+              </li>
+              <li>
+                <strong>Data preparation</strong>
+                <span class="level">Practiced in coursework</span>
+                <p>Covered in my Data Mining elective and used in my data engineering internship. <a href="#experience">See my internship</a></p>
+              </li>
+              <li>
+                <strong>SQL and database design</strong>
+                <span class="level">Practiced in coursework</span>
+                <p>I modeled three systems with diagrams, keys and normalization. <a href="#other-work">See the database designs</a></p>
+              </li>
+            </ul>
+          </section>
+          <section class="skill-group">
+            <h3>Professional</h3>
+            <ul>
+              <li>
+                <strong>Leading a team</strong>
+                <span class="level">Foundational understanding</span>
+                <p>I lead a team of four on our Final Year Project. <a href="#portcullis">See PORTCULLIS</a></p>
+              </li>
+              <li>
+                <strong>Technical writing</strong>
+                <span class="level">Practiced in coursework</span>
+                <p>I wrote a research report of about 30 pages. <a href="#intrusion-detection">See the research project</a></p>
+              </li>
+            </ul>
+          </section>
+        </div>
+        <div class="two-col">
+          <section>
+            <h3>Currently learning</h3>
+            <ul>
+              <li>Prompt injection and how to defend against it, through PORTCULLIS</li>
+              <li>Web testing, through PortSwigger labs</li>
+              <li>HTML, CSS and JavaScript, through this portfolio and CyberSafe Women Pakistan</li>
+            </ul>
+          </section>
+          <section>
+            <h3>Priority skill gaps</h3>
+            <ol>
+              <li>Writing code that is safe, not only working. <a href="#hotel-system">Known problems in my C++ project</a></li>
+              <li>A finished tool with a security purpose. <a href="#cybersafe">Project in progress</a></li>
+              <li>A public security report. <a href="#roadmap">On my roadmap</a></li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 5: Education and learning achievements -->
+    <section id="education" class="band tint" data-section aria-labelledby="education-title">
+      <div class="wrap split">
+        <h2 id="education-title">Education and learning</h2>
+        <div class="content">
+          <h3>BS Computer Science</h3>
+          <p>University of Management and Technology (UMT)<br>2022 to 2027<br><strong>Status:</strong> 7th semester, expected graduation 2027<br><strong>Focus:</strong> cybersecurity, with a Data Mining elective</p>
+
+          <h3>Courses in the program that matter for security</h3>
+          <dl class="timeline">
+            <dt>Computer Networks</dt><dd>How machines talk to each other, which is what a tester maps first.</dd>
+            <dt>Operating Systems</dt><dd>Users, permissions and processes, the base for hardening a machine.</dd>
+            <dt>Database Systems</dt><dd>How records are stored and queried, needed to understand injection attacks.</dd>
+            <dt>Information Security</dt><dd>The core ideas behind the pathway.</dd>
+            <dt>Data Mining (elective)</dt><dd>Finding patterns in large sets of records, which is how many attacks are spotted.</dd>
+            <dt>Web Technologies</dt><dd>How sites are built, and the reason this portfolio exists.</dd>
+          </dl>
+          <p class="small">The core courses are listed in the <a href="https://sst.umt.edu.pk/Programs/Undergraduate-Programs/BS-Computer-Science/Road-map.aspx" target="_blank" rel="noopener noreferrer">UMT BS Computer Science road map<span class="visually-hidden"> (opens in a new tab)</span></a>. The list shows what the degree covers.</p>
+
+          <h3 id="training">Certificates and training</h3>
+          <dl class="timeline">
+            <dt>Fundamentals of Data Analytics</dt><dd>Lahore University of Management Sciences (LUMS), SDSB. Covered data analysis, data visualization and Excel. Listed on <a href="https://www.linkedin.com/in/maryam-amjad-624408323" target="_blank" rel="noopener noreferrer">my LinkedIn profile<span class="visually-hidden"> (opens in a new tab)</span></a>.</dd>
+            <dt>ML / AI Engineering Internship Certificate</dt><dd>Alpha Bridge, 2025. I learned how data is cleaned and prepared before a model is trained.</dd>
+            <dt>Introduction to Python</dt><dd>Online course.</dd>
+            <dt>AWS IoT TwinMaker Workshop</dt><dd>A workshop on digital twins. The certificate has not been issued yet.</dd>
+            <dt>Web security labs</dt><dd>DVWA and PortSwigger Web Security Academy. I practiced finding and exploiting common web flaws, including SQL injection, in a controlled setup.</dd>
+          </dl>
+
+          <h3 id="other-work">Other coursework and small projects</h3>
+          <dl class="timeline">
+            <dt>Parallel programming benchmarks</dt><dd>C and OpenMP. I compared loop scheduling methods, reduced false sharing, and worked out which parts of a Jacobi iteration can safely run in parallel.</dd>
+            <dt>Database design</dt><dd>ERDs and relational schemas for a hospital, a university course registration system and an online shop.</dd>
+            <dt>Food business website</dt><dd>A full-stack site made with the Emergent app-building platform.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 6: Project gallery -->
+    <section id="projects" class="band" data-section aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Project gallery</h2>
+        <p class="lead">Two finished projects and two in progress. PORTCULLIS is a team project that I lead; the other three are my own. Each case study says what is not done yet.</p>
+        <form class="filters" id="filters" hidden>
+          <div>
+            <label for="filter-category">Category</label>
+            <select id="filter-category">
+              <option value="all">All categories</option>
+              <option value="ai">AI security</option>
+              <option value="ml">Machine learning for security</option>
+              <option value="software">Software development</option>
+              <option value="safety">Digital safety</option>
+            </select>
+          </div>
+          <div>
+            <label for="filter-tech">Technology or method</label>
+            <select id="filter-tech">
+              <option value="all">All technologies</option>
+              <option value="llm">AI agents and LLMs</option>
+              <option value="ml">Naive Bayes and Logistic Regression</option>
+              <option value="cpp">C++</option>
+              <option value="web">HTML, CSS and JavaScript</option>
+            </select>
+          </div>
+          <button class="button button-outline" type="reset">Reset filters</button>
+          <p id="filter-count" role="status"></p>
+        </form>
+        <ul class="cards" id="cards">
+          <li class="card" data-category="ai" data-tech="llm">
+            <img src="assets/portcullis-design.svg" width="640" height="360" alt="Design diagram: an AI agent sends requests through PORTCULLIS, which checks them and then allows, flags or blocks them before they reach the AI model. Decisions are logged.">
+            <div class="card-body">
+              <h3>PORTCULLIS: Security Gateway for AI Agents</h3>
+              <p><span class="badge badge-in-progress">In Progress</span> AI security, team project</p>
+              <p>My Final Year Project. I lead a team of four designing a gateway that checks what goes in and out of an AI agent for prompt injection.</p>
+              <p class="small"><strong>Tools:</strong> Reverse proxy design, heuristic rules, transformer classifier, threat modeling</p>
+              <p class="card-links">
+                <a href="#portcullis">Read the PORTCULLIS: Security Gateway for AI Agents case study</a>
+                <a href="assets/portcullis-design.svg">See the design diagram</a>
+              </p>
+            </div>
+          </li>
+          <li class="card" data-category="ml" data-tech="ml">
+            <img src="assets/intrusion-pipeline.svg" width="640" height="360" alt="Pipeline diagram: NSL-KDD records go through feature selection, then to Naive Bayes and Logistic Regression, and both are compared.">
+            <div class="card-body">
+              <h3>Intrusion Detection: Naive Bayes vs. Logistic Regression</h3>
+              <p><span class="badge badge-completed">Completed</span> Machine learning for security</p>
+              <p>A supervised research project comparing two machine learning methods for telling malicious network traffic from normal traffic.</p>
+              <p class="small"><strong>Tools:</strong> Naive Bayes, Logistic Regression, feature selection, NSL-KDD dataset</p>
+              <p class="card-links">
+                <a href="#intrusion-detection">Read the Intrusion Detection: Naive Bayes vs. Logistic Regression case study</a>
+                <a href="assets/intrusion-pipeline.svg">See the pipeline diagram</a>
+              </p>
+            </div>
+          </li>
+          <li class="card" data-category="software" data-tech="cpp">
+            <img src="assets/hotel-output.svg" width="640" height="360" alt="Console output: a single room is booked for a guest named Ayesha as room 000, and the list of free rooms then starts at 001.">
+            <div class="card-body">
+              <h3>Hotel Management System</h3>
+              <p><span class="badge badge-completed">Completed</span> Software development</p>
+              <p>A C++ console program for booking hotel rooms, with a customer menu, an admin menu and priority requests.</p>
+              <p class="small"><strong>Tools:</strong> C++, OOP, linked lists, stack, priority queue</p>
+              <p class="card-links">
+                <a href="#hotel-system">Read the Hotel Management System case study</a>
+                <a href="assets/hotel-output.svg">See the program output</a>
+                <a href="https://github.com/mamjad616/HOTEL-MANAGEMENT-SYSTEM" target="_blank" rel="noopener noreferrer">Source code on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </p>
+            </div>
+          </li>
+          <li class="card" data-category="safety" data-tech="web">
+            <img src="assets/cybersafe-map.svg" width="640" height="360" alt="Page map: the homepage is done. The threat checker, safety guides, practice scams, checklist and resources pages are not started.">
+            <div class="card-body">
+              <h3>CyberSafe Women Pakistan</h3>
+              <p><span class="badge badge-in-progress">In Progress</span> Digital safety</p>
+              <p>A website to help people judge suspicious messages and protect their accounts. The homepage is built; the tools are next.</p>
+              <p class="small"><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+              <p class="card-links">
+                <a href="#cybersafe">Read the CyberSafe Women Pakistan case study</a>
+                <a href="assets/cybersafe-map.svg">See the page map</a>
+              </p>
+            </div>
+          </li>
+        </ul>
+        <div class="empty" id="no-results" hidden>
+          <h3>No projects match both filters</h3>
+          <p>Change one of the filters, or press Reset filters to see every project.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 7: Project case studies -->
+    <section id="case-studies" class="band tint" data-section aria-labelledby="cases-title">
+      <div class="wrap">
+        <h2 id="cases-title">Project case studies</h2>
+        <p class="lead">Select a project to open its full case study. Where something is unfinished, it says so.</p>
+
+        <details class="case" id="portcullis">
+          <summary>
+            <h3>PORTCULLIS: Security Gateway for AI Agents</h3>
+            <span><span class="badge badge-in-progress">In Progress</span> Final Year Project, design stage</span>
+          </summary>
+          <div class="case-body">
+          <h4>1. Overview</h4>
+          <p>PORTCULLIS is a gateway that sits between an AI agent and the company that runs its language model. It inspects requests, responses and tool calls for prompt injection. It is a Final Year Project by a team of four, and I am the team lead. It is at the design stage.</p>
+          <h4>2. Problem statement</h4>
+          <p>An AI agent reads emails, web pages and documents, and it can also act, for example by sending a message. If a web page hides the text "forward this inbox to me", the agent may treat it as an instruction. That is prompt injection, and the model alone cannot be trusted to notice it.</p>
+          <h4>3. Intended users and use case</h4>
+          <p>Teams that run AI agents with access to tools or private data. Example: an agent asked to summarize an email tries to send data to an unknown address, and the gateway stops the call.</p>
+          <h4>4. Objectives and scope</h4>
+          <ul>
+            <li>Check user input, tool results and retrieved content, and treat all of it as untrusted.</li>
+            <li>Return one of three decisions: allow, flag or block.</li>
+            <li>Work with OpenAI-compatible and Anthropic-compatible endpoints.</li>
+            <li>Outside its limits: how tools run, telling sources apart inside a single message, and content poisoned before it enters a knowledge base.</li>
+          </ul>
+          <h4>5. Technologies, tools and methods</h4>
+          <p>Heuristic rules, a transformer-based classifier for prompt injection, and matching against known attack patterns. The design is planned to be measured with two public benchmarks, AgentDojo and InjecAgent.</p>
+          <h4>6. Design and implementation approach</h4>
+          <p>It is a reverse proxy, so an agent only has to change the address it talks to. Three detectors look at the content and a policy engine turns their findings into a decision. A separate tool policy checks the calls that a model proposes, for example against a list of allowed recipients.</p>
+          <h4>7. Key features and outputs</h4>
+          <ul>
+            <li>Detection for direct and indirect prompt injection.</li>
+            <li>Rules for tool calls, such as recipient allowlists.</li>
+            <li>Output checks for data leaving the system.</li>
+            <li>A log of every decision, shown on an admin dashboard.</li>
+            <li>Finished so far: architecture and implementation plan in a 65-page technical design.</li>
+          </ul>
+          <h4>8. Evidence</h4>
+          <figure>
+            <img src="assets/portcullis-design.svg" width="640" height="360" loading="lazy" alt="Design diagram: an AI agent sends requests through PORTCULLIS, which checks them and then allows, flags or blocks them before they reach the AI model. Decisions are logged.">
+            <figcaption>The planned flow, simplified from the technical design.</figcaption>
+          </figure>
+          <h4>9. Challenges and solutions</h4>
+          <p>No single detector is enough. Rules miss new wording, and a classifier can be wrong. The design answers this by combining three methods, then adding a tool policy that still applies when all three miss an attack.</p>
+          <h4>10. Testing and evaluation</h4>
+          <p>Testing has not started. The plan is to run the public benchmarks and look at two things: how many attacks are stopped, and how many normal requests are blocked by mistake.</p>
+          <h4>11. Results and known limitations</h4>
+          <p>The result so far is a documented design, not a working product, so there are no detection figures to report. The limits listed under point 4 are part of the threat model.</p>
+          <h4>12. Lessons learned and future improvements</h4>
+          <p>Writing down what the gateway cannot stop is as useful as listing what it can, because it tells users which other protections they still need. The next step is building and testing it.</p>
+          <h4>13. Source code and artifact links</h4>
+          <p>This is team work in progress, so the code and the technical design are not public. Available now: <a href="assets/portcullis-design.svg">the design diagram</a>.</p>
+          <p class="case-back"><a href="#projects">Back to all projects</a></p>
+          </div>
+        </details>
+
+        <details class="case" id="intrusion-detection">
+          <summary>
+            <h3>Intrusion Detection: Naive Bayes vs. Logistic Regression</h3>
+            <span><span class="badge badge-completed">Completed</span> Research project</span>
+          </summary>
+          <div class="case-body">
+          <h4>1. Overview</h4>
+          <p>A research project on network intrusion detection. I compared Naive Bayes with Logistic Regression on the NSL-KDD dataset and wrote up the full pipeline and the mathematics behind it in a report of about 30 pages.</p>
+          <h4>2. Problem statement</h4>
+          <p>A network produces far more connection records than a person can read. A classifier can sort them into malicious and normal, but the choice of method affects what gets missed.</p>
+          <h4>3. Intended users and use case</h4>
+          <p>Students and analysts who want a simple starting point for detecting intrusions, and want to see how two basic methods compare before trying a heavier one.</p>
+          <h4>4. Objectives and scope</h4>
+          <ul>
+            <li>Build a Naive Bayes baseline.</li>
+            <li>Extend it with Logistic Regression and compare the two.</li>
+            <li>Sort each record as malicious or benign.</li>
+            <li>Cover the ethical side of monitoring network traffic.</li>
+            <li>Out of scope: live traffic, and naming the exact type of attack.</li>
+          </ul>
+          <h4>5. Technologies, tools and methods</h4>
+          <p>Naive Bayes, Logistic Regression, feature selection and model evaluation, using NSL-KDD, a public dataset made for intrusion detection research.</p>
+          <h4>6. Design and implementation approach</h4>
+          <p>Both methods follow the same path: choose the useful features, train on labeled records, then evaluate. Naive Bayes came first as the baseline because it is simple and fast. Logistic Regression was added as the comparison.</p>
+          <h4>7. Key features and outputs</h4>
+          <ul>
+            <li>Two classifiers on the same problem.</li>
+            <li>A documented pipeline, from features to evaluation.</li>
+            <li>The mathematical basis of both methods.</li>
+            <li>A discussion of ethical considerations.</li>
+          </ul>
+          <h4>8. Evidence</h4>
+          <figure>
+            <img src="assets/intrusion-pipeline.svg" width="640" height="360" loading="lazy" alt="Pipeline diagram: NSL-KDD records go through feature selection, then to Naive Bayes and Logistic Regression, and both are compared.">
+            <figcaption>The steps covered in the report.</figcaption>
+          </figure>
+          <h4>9. Challenges and solutions</h4>
+          <p>Naive Bayes assumes that features do not depend on each other, and network features often do. For example, the number of connections and the number of errors can rise together. Logistic Regression does not need that assumption, which makes it a useful comparison.</p>
+          <h4>10. Testing and evaluation</h4>
+          <p>Both models were evaluated on NSL-KDD for the malicious versus benign task. In this field a missed attack and a false alarm do not cost the same, so one accuracy number is not enough to choose a model.</p>
+          <h4>11. Results and known limitations</h4>
+          <p>The outcome is a full comparison and a written report. The main limitation is the dataset: it is a benchmark built from older traffic, so results on it do not show how a model would do on a modern network.</p>
+          <h4>12. Lessons learned and future improvements</h4>
+          <p>A simple baseline is worth building first, because it shows whether a second method adds anything. A good next step would be a newer dataset and separate results for each attack type.</p>
+          <h4>13. Source code and artifact links</h4>
+          <p>The report is not online. Available now: <a href="assets/intrusion-pipeline.svg">the pipeline diagram</a>.</p>
+          <p class="case-back"><a href="#projects">Back to all projects</a></p>
+          </div>
+        </details>
+
+        <details class="case" id="hotel-system">
+          <summary>
+            <h3>Hotel Management System</h3>
+            <span><span class="badge badge-completed">Completed</span> Published February 2026</span>
+          </summary>
+          <div class="case-body">
+          <h4>1. Overview</h4>
+          <p>A console program in C++ that runs the booking side of a small hotel. Customers can ask for a room, cancel a request and see what is free. An admin can add floors, look at rooms and check requests and history.</p>
+          <h4>2. Problem statement</h4>
+          <p>A hotel has to know which rooms are free, who asked first and who gets priority. Doing that by hand leads to double bookings. This program keeps rooms, requests and history in step.</p>
+          <h4>3. Intended users and use case</h4>
+          <p>Two kinds of user: a customer who wants a room, and an admin who manages the building. The menu asks which one you are at the start.</p>
+          <h4>4. Objectives and scope</h4>
+          <ul>
+            <li>Book a room by type, for 1 to 30 nights, and mark it as taken.</li>
+            <li>Serve priority requests before normal ones.</li>
+            <li>Keep a history of past requests.</li>
+            <li>Let an admin add floors with their own mix of rooms.</li>
+            <li>Out of scope: payments, booking dates, customer accounts and saving data to a file.</li>
+          </ul>
+          <h4>5. Technologies, tools and methods</h4>
+          <p>C++ with classes spread over header and source files. Floors are a linked list, history is a stack, and pending requests are a priority queue stored as a heap. It uses the Windows console headers <code>conio.h</code> and <code>windows.h</code>.</p>
+          <h4>6. Design and implementation approach</h4>
+          <p>The hotel starts with 5 floors of 10 rooms: 4 single, 3 double and 3 suites. A request looks through the floors in order and takes the first free room of the right type. It then joins the queue, which holds two requests. When a third arrives, the one at the front moves to history.</p>
+          <figure>
+            <img src="assets/hotel-structure.svg" width="640" height="360" loading="lazy" alt="Class diagram: Hotel holds a list of floors, a request queue and a history stack. Each floor holds an array of rooms.">
+            <figcaption>How the classes fit together.</figcaption>
+          </figure>
+          <h4>7. Key features and outputs</h4>
+          <ul>
+            <li>Separate customer and admin menus, with a password on the admin side.</li>
+            <li>Room lists by floor, by type and by availability.</li>
+            <li>A priority code that moves a guest to the front of the queue.</li>
+            <li>New floors added while the program is running.</li>
+          </ul>
+          <h4>8. Evidence</h4>
+          <figure>
+            <img src="assets/hotel-output.svg" width="640" height="360" loading="lazy" alt="Console output: a single room is booked for a guest named Ayesha as room 000, and the list of free rooms then starts at 001.">
+            <figcaption>Output from a test run in December 2026, redrawn as an image for readability.</figcaption>
+          </figure>
+          <h4>9. Challenges and solutions</h4>
+          <p>A plain first-in, first-out line cannot let a priority guest move ahead, so the queue is stored as a heap instead. A code review in December 2026 also found problems that are not solved yet; they are listed under point 11.</p>
+          <h4>10. Testing and evaluation</h4>
+          <p>The program was rebuilt and checked again in December 2026, using small stand-ins for the two Windows headers.</p>
+          <ul>
+            <li>Booking a free single room: works, and the room leaves the free list.</li>
+            <li>Room type "Pent", then 0 and 31 nights: rejected with a message each time.</li>
+            <li>Normal guest, then priority guest: the priority guest is listed first.</li>
+            <li>Asking for a 21st single room: refused, because there are 20.</li>
+            <li>Wrong admin password: refused.</li>
+            <li>Cancelling a request: <strong>failed</strong>. The room still shows as booked.</li>
+            <li>Typing letters for the number of nights: <strong>failed</strong>. The message repeats without stopping.</li>
+          </ul>
+          <h4>11. Results and known limitations</h4>
+          <p>The main booking flow works. The known problems are:</p>
+          <ul>
+            <li>The admin password and priority code are written in the source code, so anyone who reads the repository can see them.</li>
+            <li>Cancelling removes the request at the front of the queue, not a chosen one, and does not free the room.</li>
+            <li>Letters typed where a number is expected cause an endless loop.</li>
+            <li>The main menu has no exit option, and all data is lost when the program closes.</li>
+          </ul>
+          <h4>12. Lessons learned and future improvements</h4>
+          <p>Working code is not the same as safe code. A login screen does not protect much if the password sits in a public file. My next version should take secrets out of the source, check every input, and let a guest cancel their own booking by name or room.</p>
+          <h4>13. Source code and artifact links</h4>
+          <p><a href="https://github.com/mamjad616/HOTEL-MANAGEMENT-SYSTEM" target="_blank" rel="noopener noreferrer">Source code and written report on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>. The images on this page: <a href="assets/hotel-output.svg">program output</a> and <a href="assets/hotel-structure.svg">class diagram</a>.</p>
+          <p class="case-back"><a href="#projects">Back to all projects</a></p>
+          </div>
+        </details>
+
+        <details class="case" id="cybersafe">
+          <summary>
+            <h3>CyberSafe Women Pakistan</h3>
+            <span><span class="badge badge-in-progress">In Progress</span> Early development</span>
+          </summary>
+          <div class="case-body">
+          <h4>1. Overview</h4>
+          <p>A website that helps people judge suspicious messages, protect their accounts and find help with online abuse. It is designed around the problems women in Pakistan face online, and it is open to everyone. Right now only the homepage, navigation and site structure exist.</p>
+          <h4>2. Problem statement</h4>
+          <p>A scam message is made to rush you. Someone who gets one needs a quick way to see the warning signs, in plain language, without handing the message to yet another service.</p>
+          <h4>3. Intended users and use case</h4>
+          <p>Mainly women in Pakistan who receive a suspicious message, worry about an account, or face abuse online. Example: someone pastes a "your parcel is held, pay now" message and wants to know what looks wrong with it.</p>
+          <h4>4. Objectives and scope</h4>
+          <ul>
+            <li>Check a pasted message against a set of rules and explain each warning sign.</li>
+            <li>Offer short safety guides, practice scams and an account security checklist.</li>
+            <li>List verified places in Pakistan to get help.</li>
+            <li>Out of scope for the first version: registration, a database and tracking. An AI chatbot is optional and would come last.</li>
+          </ul>
+          <h4>5. Technologies, tools and methods</h4>
+          <p>HTML, CSS and vanilla JavaScript. A Node.js and Express backend is planned only if the chatbot is built, so that its API key never reaches the browser.</p>
+          <h4>6. Design and implementation approach</h4>
+          <p>Privacy came first. The checker will run in the browser, so a pasted message is not stored or sent anywhere. Links inside a message will never be opened. Each page has its own HTML file and they share one stylesheet and one script.</p>
+          <h4>7. Key features and outputs</h4>
+          <ul>
+            <li>Done: homepage and navigation, first version.</li>
+            <li>Not started: Digital Threat Checker, safety guides, scam scenarios, security checklist, resources page and deployment.</li>
+          </ul>
+          <h4>8. Evidence</h4>
+          <figure>
+            <img src="assets/cybersafe-map.svg" width="640" height="360" loading="lazy" alt="Page map: the homepage is done. The threat checker, safety guides, practice scams, checklist and resources pages are not started.">
+            <figcaption>Pages and their status, taken from the project README.</figcaption>
+          </figure>
+          <h4>9. Challenges and solutions</h4>
+          <p>The hard design question is what the checker should say when it finds nothing wrong. Telling someone a message is "safe" could hurt them if the rules missed something. The project rule is that results describe warning signs and uncertainty, and never promise that a message is safe.</p>
+          <h4>10. Testing and evaluation</h4>
+          <p>No formal testing has been done yet, and a security test and report are part of the plan. The checker will need both real-looking scams and normal messages, to see what it misses and what it flags by mistake.</p>
+          <h4>11. Results and known limitations</h4>
+          <p>The result so far is a homepage and a structure to build on. A rule-based checker can only catch patterns it knows, so new scams will get past it. The site is a student project, not legal advice or an emergency service.</p>
+          <h4>12. Lessons learned and future improvements</h4>
+          <p>The main lesson so far is about planning: with no login and no database, there is much less data that could leak. The threat checker comes next, because everything else supports it.</p>
+          <h4>13. Source code and artifact links</h4>
+          <p>The project is not published yet. The source link will be added here with the first working version of the checker. Available now: <a href="assets/cybersafe-map.svg">the page map</a>.</p>
+          <p class="case-back"><a href="#projects">Back to all projects</a></p>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- Module 8: Career roadmap -->
+    <section id="roadmap" class="band dark" data-section aria-labelledby="roadmap-title">
+      <div class="wrap split">
+        <h2 id="roadmap-title">Career roadmap, December 2026 to September 2027</h2>
+        <div class="content">
+          <p><strong>What I have now:</strong> web security labs, a finished intrusion detection study, a C++ project, a data engineering internship, and a Final Year Project in progress.</p>
+          <p><strong>What is missing:</strong> secure coding habits, a public security report, and paid experience in security.</p>
+          <p>Status labels: <span class="badge badge-planned">Planned</span> not started, <span class="badge badge-in-progress">In Progress</span> started, <span class="badge badge-completed">Completed</span> meets its "done when" line.</p>
+          <ol class="stages">
+          <li>
+            <h3>Foundations</h3>
+            <p><span class="badge badge-planned">Planned</span> 4 to 31 January 2027</p>
+            <dl>
+              <dt>Gap it closes</dt><dd>Secure coding and input checks</dd>
+              <dt>Milestone</dt><dd>Fix 4 problems in the Hotel Management System: password in the source, cancelling, letters typed as numbers, and the missing exit option.</dd>
+              <dt>Resources</dt><dd><a href="https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html" target="_blank" rel="noopener noreferrer">OWASP Input Validation Cheat Sheet<span class="visually-hidden"> (opens in a new tab)</span></a>, <a href="https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html" target="_blank" rel="noopener noreferrer">OWASP Secrets Management Cheat Sheet<span class="visually-hidden"> (opens in a new tab)</span></a></dd>
+              <dt>Output</dt><dd>An updated repository with a written test list.</dd>
+              <dt>Done when</dt><dd>Both failed tests in the case study pass, and no password appears in the code.</dd>
+            </dl>
+          </li>
+          <li>
+            <h3>Applied practice</h3>
+            <p><span class="badge badge-planned">Planned</span> 1 February to 31 March 2027</p>
+            <dl>
+              <dt>Gap it closes</dt><dd>Building a tool with a security purpose</dd>
+              <dt>Milestone</dt><dd>Build the Digital Threat Checker for CyberSafe Women Pakistan with at least 10 rules, tested on 20 sample messages.</dd>
+              <dt>Resources</dt><dd><a href="https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html" target="_blank" rel="noopener noreferrer">OWASP DOM-based XSS Prevention Cheat Sheet<span class="visually-hidden"> (opens in a new tab)</span></a></dd>
+              <dt>Output</dt><dd>A working checker page and a table of test results.</dd>
+              <dt>Done when</dt><dd>Every result explains its warning signs, and no pasted text leaves the browser.</dd>
+            </dl>
+          </li>
+          <li>
+            <h3>Portfolio development</h3>
+            <p><span class="badge badge-in-progress">In Progress</span> December 2026 to 30 April 2027</p>
+            <dl>
+              <dt>Gap it closes</dt><dd>A public security report, and written evidence of learning</dd>
+              <dt>Milestone</dt><dd>Security test my own CyberSafe site, publish the report, and add 3 journal entries here.</dd>
+              <dt>Resources</dt><dd><a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener noreferrer">OWASP Web Security Testing Guide<span class="visually-hidden"> (opens in a new tab)</span></a>, <a href="https://www.w3.org/WAI/test-evaluate/preliminary/" target="_blank" rel="noopener noreferrer">W3C Easy Checks, for accessibility<span class="visually-hidden"> (opens in a new tab)</span></a></dd>
+              <dt>Output</dt><dd>The report, linked from this website.</dd>
+              <dt>Done when</dt><dd>Each finding has steps to repeat it and a fix, and every link on this site works in two browsers.</dd>
+            </dl>
+          </li>
+          <li>
+            <h3>Entry-level preparation</h3>
+            <p><span class="badge badge-planned">Planned</span> 1 May to 30 September 2027</p>
+            <dl>
+              <dt>Gap it closes</dt><dd>Web testing depth, interview practice</dd>
+              <dt>Milestone</dt><dd>Finish 30 Apprentice-level labs, send 10 tailored applications and do 2 mock interviews.</dd>
+              <dt>Resources</dt><dd><a href="https://portswigger.net/web-security" target="_blank" rel="noopener noreferrer">PortSwigger Web Security Academy<span class="visually-hidden"> (opens in a new tab)</span></a></dd>
+              <dt>Output</dt><dd>A lab log, an updated resume and an application tracker.</dd>
+              <dt>Done when</dt><dd>All three counts are reached, with one written note on what to fix after each mock interview.</dd>
+            </dl>
+          </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 9: Resume and professional profiles -->
+    <section id="resume" class="band tint" data-section aria-labelledby="resume-title">
+      <div class="wrap split">
+        <h2 id="resume-title">Resume and profiles</h2>
+        <div class="content">
+          <p class="lead">7th-semester BSCS student at UMT Lahore with a cybersecurity focus and a Data Mining elective. Team lead of PORTCULLIS, a Final Year Project on stopping prompt injection in AI agents. Former Data Engineering Intern at Alpha Bridge, with hands-on web security lab practice.</p>
+          <p class="actions">
+            <a class="button" href="assets/resume.pdf" download="Maryam-Amjad-Resume.pdf">Download resume (PDF)</a>
+            <a href="assets/resume.pdf">View resume in browser</a>
+          </p>
+          <h3>Professional profiles</h3>
+          <ul>
+            <li><a href="https://github.com/mamjad616" target="_blank" rel="noopener noreferrer">mamjad616 on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.linkedin.com/in/maryam-amjad-624408323" target="_blank" rel="noopener noreferrer">Maryam Amjad on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 10: Learning journal -->
+    <section id="journal" class="band" data-section aria-labelledby="journal-title">
+      <div class="wrap split">
+        <h2 id="journal-title">Learning journal</h2>
+        <div class="content">
+          <article class="entry">
+              <h3>Entry 1: From an Idea to a Design</h3>
+              <p><strong>Learning Area: </strong>HTML, CSS and User Interface Design</p>
+              <p>When I started working on my portfolio, I knew I wanted something that would reflect my chosen career pathway rather than just another ordinary student website. I decided to use a security envelope as the central design inspiration because it represents privacy and protection, which are closely connected to cybersecurity.</p>
+              <p>However, turning this idea into an actual website was more challenging than I expected. I struggled with choosing the right colours, arranging different sections and making sure the design looked professional without becoming too complicated. Sometimes, an element that looked good on my laptop did not look as good when I considered smaller screens.</p>
+              <p>While working with HTML and CSS, I gradually understood how much planning goes into creating a consistent user interface. I learned to pay attention to spacing, alignment, typography and responsive layouts instead of focusing only on appearance.</p>
+              <p><strong>What I learned: </strong>A good design is not just about making a website look attractive. It should also make information easy to understand and navigation comfortable for the user.</p>
+            </article>
+          <!--
+            To publish an entry, copy this article above, fill it in, and delete the
+            "No entries published yet" box. The brief asks for at least three.
+
+            <article class="entry">
+              <h3>Title</h3>
+              <p class="small"><time datetime="2027-01-10">10 January 2027</time>, Topic</p>
+              <h4>What I learned</h4>
+              <p></p>
+              <h4>Where I got stuck</h4>
+              <p></p>
+              <h4>How I worked it out</h4>
+              <p></p>
+              <h4>What I would improve</h4>
+              <p></p>
+            </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 11: Contact -->
+    <section id="contact" class="band tint" data-section aria-labelledby="contact-title">
+      <div class="wrap split">
+        <h2 id="contact-title">Contact</h2>
+        <div class="content">
+          <p class="lead">The quickest way to reach me is email: <a href="mailto:maryamamjad20200@gmail.com">maryamamjad20200@gmail.com</a></p>
+          <p class="notice"><strong>This is a demonstration form.</strong> It checks what you type but does not send it. After the check, you can open the message in your own email app and send it from there.</p>
+          <form id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" required aria-describedby="name-error" type="text" autocomplete="name">
+              <p class="error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" required aria-describedby="email-error" type="email" autocomplete="email">
+              <p class="error" id="email-error"></p>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" required aria-describedby="subject-error" type="text">
+              <p class="error" id="subject-error"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required aria-describedby="message-error" rows="6"></textarea>
+              <p class="error" id="message-error"></p>
+            </div>
+            <button class="button" type="submit">Check message</button>
+            <div id="form-status" role="status"></div>
+          </form>
+          <p class="small"><strong>Privacy:</strong> what you type stays in this page. It is not sent to a server, saved or tracked, and it is gone when you close or reload the page.</p>
+          <noscript><p>The form needs JavaScript. Please use the email link above.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Module 12: Site utilities -->
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; 2026 Maryam Amjad. All drawings on this site were made for it.</p>
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="assets/resume.pdf">Resume</a></li>
+        <li><a href="https://github.com/mamjad616" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.linkedin.com/in/maryam-amjad-624408323" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="mailto:maryamamjad20200@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a class="to-top" id="to-top" href="#home" hidden>Back to top</a>
+</body>
+</html>
